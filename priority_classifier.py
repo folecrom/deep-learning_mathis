@@ -4,7 +4,7 @@
 import pandas as pd
 import numpy as np
 import torch
-
+import matplotlib.pyplot as plt
 from sklearn.model_selection import train_test_split
 from sklearn.preprocessing import LabelEncoder
 from sklearn.metrics import classification_report, confusion_matrix, accuracy_score, f1_score
@@ -212,3 +212,35 @@ print("\nNOUVEAUX TESTS DE PREDICTION :")
 print("1.", predict("Mon colis est en retard depuis 10 jours", "livraison"))
 print("2.", predict("Je ne peux plus me connecter à mon compte", "technique"))
 print("3.", predict("Le produit est cassé à la livraison", "reclamation"))
+
+# =========================
+# 17. GRAPHIQUE EVOLUTION TRAINING (ACCURACY + F1)
+# =========================
+
+history = trainer.state.log_history
+
+epochs = []
+eval_accuracy = []
+eval_f1 = []
+
+for log in history:
+    if "eval_accuracy" in log and "eval_f1_macro" in log:
+        epochs.append(log["epoch"])
+        eval_accuracy.append(log["eval_accuracy"])
+        eval_f1.append(log["eval_f1_macro"])
+
+# =========================
+# PLOT
+# =========================
+plt.figure()
+
+plt.plot(epochs, eval_accuracy, label="Accuracy")
+plt.plot(epochs, eval_f1, label="F1-score macro")
+
+plt.title("Évolution du modèle PRIORITY")
+plt.xlabel("Epoch")
+plt.ylabel("Score")
+plt.legend()
+plt.grid(True)
+
+plt.show()

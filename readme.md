@@ -6,8 +6,6 @@ Ce projet vise à automatiser la gestion des tickets support générés à parti
 
 L’objectif est de structurer automatiquement les demandes clients et de déterminer leur niveau de priorité afin d’améliorer l’efficacité des équipes support.
 
-Le système repose sur un modèle de Deep Learning basé sur **CamemBERT**, spécialement adapté et entraîné pour la langue française.
-
 ---
 
 ## Architecture du système
@@ -91,68 +89,81 @@ Le pipeline de préparation des données suit les étapes suivantes :
 > `CONTEXTE: livraison | MESSAGE: Mon colis est en retard depuis 10 jours`
 
 ---
-
 ## Configuration Technique et Entraînement
 
-### Modèle d’intelligence artificielle
-* **Modèle de base :** `camembert-base` (Hugging Face)
-* **Méthode :** Fine-tuning supervisé pour la classification de séquences (`AutoModelForSequenceClassification`).
+### Architecture du Modèle d'Intelligence Artificielle
+Pour ce modèle de priorisation, le choix s'est porté sur une architecture sur-mesure construite **from scratch** en PyTorch, plutôt que sur un modèle pré-entraîné lourd :
+
+* **Pipeline de Tokenisation :** Tokeniseur personnalisé basé sur la fréquence lexicale (*Vocabulary Counter*), limité aux 10 000 mots les plus fréquents (`max_vocab = 10000`).
+* **Gestion des séquences :** Troncature et complétion (*Padding*) fixe à une longueur maximale de 60 tokens (`max_len = 60`).
+* **Réseau de Neurones :**
+  * Une couche d'**Embedding** (dimension 128) pour projeter les tokens dans un espace vectoriel continu.
+  * Un **LSTM Bidirectionnel (Bi-LSTM)** (dimension cachée de 128) capable de capturer le contexte sémantique de gauche à gauche et de droite à gauche.
+  * Une opération de **Max Pooling** temporel sur les sorties de l'LSTM pour extraire les caractéristiques et les mots-clés les plus saillants du message.
+  * Une régularisation forte par **Dropout (0.5)** pour limiter drastiquement le surapprentissage (*overfitting*).
+  * Un classifieur dense multi-couches (Dense -> ReLU -> Dropout -> Dense).
 
 ### Technologies utilisées
 * **Langage :** Python
-* **Framework DL :** PyTorch
-* **NLP :** Hugging Face (Transformers & Trainer API)
-* **Machine Learning :** Scikit-Learn
-* **Data Science :** Pandas, NumPy
+* **Framework DL :** PyTorch (`torch.nn`, `Dataset`, `DataLoader`)
+* **Machine Learning & Data Science :** Scikit-Learn, Pandas, NumPy
+* **Visualisation :** Matplotlib (Suivi des courbes d'apprentissage)
 
-### Méthodologie d’entraînement
-* **Découpage du dataset :** 80% pour l'entraînement, 20% pour le test.
-* **Stratification :** Application d'un split stratifié pour conserver la distribution des classes dans les deux sous-ensembles.
-* **Évaluation :** Suivi rigoureux des métriques à chaque époque via :
-  * L'**Accuracy** (Précision globale)
-  * Le **F1-score macro** (Robuste face aux classes déséquilibrées)
-  * La **Matrice de confusion**
+### Méthodologie et Hyperparamètres d’entraînement
+* **Structuration sémantique de l'entrée :** `CAT:[category] MSG:[ticket_text]` (permet d'injecter la catégorie comme contexte avant le message brut).
+* **Découpage du dataset :** 80% pour l'entraînement, 20% pour le test avec stratification stricte selon les classes de priorité.
+* **Optimisation :** Optimiseur **AdamW** avec un taux d'apprentissage de $3 \times 10^{-4}$ (`lr=3e-4`) et une pénalité de poids (`weight_decay=0.01`).
+* **Entraînement :** Exécuté sur **30 époques** avec des lots de taille 32 (*batch size = 32*).
+* **Évaluation :** Calcul de la perte via une `CrossEntropyLoss` et génération automatique à la fin de l'entraînement d'un graphique d'évolution de l'**Accuracy**, du **F1-score macro** et de la **Loss** via Matplotlib pour analyser la convergence.
 
 ---
 
 ## Fonctionnement du Pipeline et Exemples
 
-### Logique du code
-Le déploiement se fait via deux fonctions principales interconnectées :
+### Logique du code (Inférence)
+La prédiction finale de la priorité s'appuie sur la concaténation de la catégorie (prédite par le premier modèle) et du texte du ticket, passés à travers notre fonction d'encodage custom avant d'interroger le modèle PyTorch :
 
 ```python
-# Étape 1 : Prédire la catégorie
-category = predict_category(message)
-
-# Étape 2 : Prédire la priorité à partir du message et de la catégorie trouvée
-priority = predict_priority(message, category)
+def predict(text, category):
+    # Formate l'entrée pour correspondre à la structure apprise par le LSTM
+    text = f"CAT:{category} MSG:{text}"
+    seq = encode(text)
+    
+    tensor = torch.tensor([seq], dtype=torch.long).to(device)
+    
+    model.eval()
+    with torch.no_grad():
+        out = model(tensor)
+        pred = torch.argmax(out, dim=1).item()
+        
+    return le.inverse_transform([pred])[0]
 ```
 
-### Exemples concrets d'utilisation
+### Exemples de comportement attendus (Intégration Finale)
 
 * **Cas 1 : Problème logistique**
   * **Entrée :** *"Mon colis est en retard"*
-  * **Pipeline :** `livraison` ➔ `haute`
+  * **Pipeline sémantique :** `CAT:livraison MSG:Mon colis est en retard` ➔ `haute`
 
 * **Cas 2 : Problème d'authentification**
   * **Entrée :** *"Je ne peux plus me connecter"*
-  * **Pipeline :** `technique` ➔ `haute`
+  * **Pipeline sémantique :** `CAT:technique MSG:Je ne peux plus me connecter` ➔ `haute`
 
 * **Cas 3 : Incident produit**
-  * **Entrée :** *"Produit cassé à la livraison"*
-  * **Pipeline :** `réclamation` ➔ `haute`
+  * **Entrée :** *"Le produit est cassé à la livraison"*
+  * **Pipeline sémantique :** `CAT:livraison MSG:Le produit est cassé à la livraison` ➔ `haute`
 
 ---
 
 ## Perspectives d'amélioration
-* **Optimisation des modèles :** Hyperparameter tuning (Learning rate, Batch size) et augmentation de la taille du dataset d'entraînement.
-* **Évolution fonctionnelle :** Passage à une classification multi-label (un ticket peut toucher plusieurs sujets) et intégration d'un module d'analyse de sentiment (détection de l'agacement client).
-* **Industrialisation :** 
-  * Création d'une API REST (FastAPI / Flask) pour intégration en production.
-  * Automatisation du routage vers les équipes spécialisées.
-  * Développement d'un Dashboard de suivi (Streamlit) pour visualiser le flux et les métriques de performance des tickets.
+* **Plongements de mots pré-entraînés (*Pre-trained Embeddings*) :** Remplacer la couche d'embedding initialisée au hasard par des poids pré-entraînés de type **FastText** ou **GloVe** en français pour donner au modèle une meilleure compréhension innée du vocabulaire dès la première époque.
+* **Équilibrage de la classe Moyenne :** Appliquer des techniques de rééchantillonnage ou ajuster les poids de la fonction de perte (`pos_weight` ou `weight` dans la CrossEntropyLoss) pour donner plus d'importance à la priorité moyenne qui a tendance à être étouffée par les priorités extrêmes.
+* **Industrialisation et API :** * Exporter le modèle entraîné au format ultra-léger **ONNX** ou enregistrer le dictionnaire de poids (`state_dict`) et le dictionnaire `word2idx` au format JSON pour des temps d'inférence inférieurs à la milliseconde.
+  * Création d'une API REST (FastAPI) pour l'intégration en production.
+  * Développement d'un Dashboard de suivi (Streamlit) pour visualiser le flux de tickets en temps réel.
 
 ---
 
 ## Résultat attendu
-Le système permet d’automatiser complètement et de manière transparente le traitement initial des tickets support en résolvant simultanément la **compréhension du besoin client** (la catégorie) et l'**évaluation du niveau d’urgence opérationnel** (la priorité).
+Le système permet d’automatiser complètement et de manière transparente le traitement initial des tickets support en résolvant simultanément la **compréhension du besoin client** (via le Modèle 1) et l'**évaluation du niveau d’urgence opérationnel** grâce à une architecture Bi-LSTM sur-mesure, rapide, légère et facilement modifiable (via le Modèle 2).
+```

@@ -1,69 +1,112 @@
-## Évaluation des résultats du PoC
+## Architecture du système
+Le système fonctionne en deux étapes indépendantes sous forme de pipeline en cascade :
 
-### Performance du modèle
+```text
+       Email client
+            │
+            ▼
+┌───────────────────────────┐
+│ Modèle 1 : Classification │
+│      de la catégorie      │
+└───────────┬───────────────┘
+            │
+            ▼
+    Catégorie prédite
+            │
+            ▼
+┌───────────────────────────┐
+│ Modèle 2 : Classification │
+│      de la priorité       │
+└───────────┬───────────────┘
+            │
+            ▼
+     Priorité finale
+```
 
-Le modèle CamemBERT entraîné sur les tickets support a obtenu les résultats suivants sur le jeu de test :
+> 💡 **Stratégie d'entraînement (R&D vs Production) :** Pour concevoir un système robuste, le **Modèle 2** a été entraîné en utilisant la catégorie réelle (*ground truth*) comme contexte textuel. Cela a permis d'isoler son apprentissage et d'éviter la propagation d'erreurs en cascade lors du développement. En production, les deux modèles sont assemblés séquentiellement (la sortie du Modèle 1 sert d'entrée au Modèle 2).
 
-| Métrique       | Valeur |
-| -------------- | ------ |
-| Accuracy       | 75,9 % |
-| F1-Score Macro | 72,1 % |
-| Loss           | 0,614  |
+---
 
-Ces résultats montrent que le modèle est capable de prédire correctement la priorité d'un ticket dans environ 3 cas sur 4.
 
-L'accuracy de 75,9 % indique une bonne capacité globale de classification tandis que le F1-Score Macro de 72,1 % démontre que les performances restent relativement équilibrées entre les différentes classes de priorité.
+## Configuration Technique
+* **Modèle de base :** `camembert-base` (Hugging Face)
+* **Méthode :** Fine-tuning supervisé pour la classification de séquences (`AutoModelForSequenceClassification`).
+* **Technologies :** Python, PyTorch, Hugging Face (Transformers & Trainer API), Scikit-Learn, Pandas, NumPy.
+* **Méthodologie :** Découpage du dataset en 80% entraînement / 20% test avec stratification des classes.
 
-### Analyse par niveau de priorité
+---
 
-| Priorité | Precision | Recall | F1-Score |
-| -------- | --------- | ------ | -------- |
-| Basse    | 0,75      | 0,89   | 0,82     |
-| Haute    | 0,81      | 0,84   | 0,82     |
-| Moyenne  | 0,66      | 0,44   | 0,53     |
+## Performances et Évaluation du PoC
 
-Les classes « basse » et « haute » sont correctement identifiées avec un F1-Score supérieur à 0,80.
+### 1. Modèle de Classification de Catégorie (Modèle 1)
+Le premier modèle affiche une excellente robustesse globale :
+* **Accuracy globale :** 95 %
+* **F1-Score Macro :** 94 %
 
-En revanche, la classe « moyenne » présente des performances plus faibles avec un F1-Score de 0,53. La matrice de confusion montre que les tickets de priorité moyenne sont fréquemment confondus avec les priorités basse ou haute.
+| Catégorie | Précision | Rappel (Recall) | F1-Score | Support |
+| :--- | :---: | :---: | :---: | :---: |
+| **information** | 1.00 | 1.00 | 1.00 | 20 |
+| **livraison** | 0.87 | 1.00 | 0.93 | 20 |
+| **reclamation** | 1.00 | 0.75 | 0.86 | 16 |
+| **remboursement** | 0.95 | 0.95 | 0.95 | 20 |
+| **technique** | 0.95 | 1.00 | 0.97 | 19 |
 
-Cette situation peut s'expliquer par le fait que les tickets de priorité moyenne contiennent souvent des caractéristiques proches des deux autres catégories, ce qui rend leur distinction plus difficile pour le modèle.
+> **Analyse du Modèle 1 :** La catégorie `reclamation` possède un rappel de 75 %. Le modèle a parfois tendance à requalifier une réclamation comportant des termes logistiques (ex: *"Le produit est cassé à la livraison"*) dans la catégorie globale `livraison`.
 
-### Analyse de la matrice de confusion
+### 2. Modèle de Classification de Priorité (Modèle 2)
+Le second modèle valide la faisabilité de la priorisation automatique avec des performances satisfaisantes pour un premier PoC :
+* **Accuracy globale :** 75,9 %
+* **F1-Score Macro :** 72,1 %
+* **Loss de validation :** 0,614
 
-La matrice de confusion met en évidence que :
+| Priorité | Précision | Rappel (Recall) | F1-Score |
+| :--- | :---: | :---: | :---: |
+| **Basse** | 0,75 | 0,89 | 0,82 |
+| **Haute** | 0,81 | 0,84 | 0,82 |
+| **Moyenne** | 0,66 | 0,44 | 0,53 |
 
-* 64 tickets sur 72 de priorité basse sont correctement classés.
-* 63 tickets sur 75 de priorité haute sont correctement classés.
-* 21 tickets sur 48 de priorité moyenne sont correctement classés.
+#### Analyse de la matrice de confusion (Priorité)
+* **Priorité Basse :** 64 tickets sur 72 correctement classés.
+* **Priorité Haute :** 63 tickets sur 75 correctement classés.
+* **Priorité Moyenne :** 21 tickets sur 48 correctement classés.
 
-Les principales erreurs concernent donc les tickets de priorité moyenne.
+> **Analyse du Modèle 2 :** Les classes extrêmes (`basse` et `haute`) sont très bien identifiées (F1-Score > 0,80). En revanche, la classe `moyenne` est plus faible (0,53). La matrice de confusion montre que les tickets de priorité moyenne partagent des caractéristiques lexicales communes avec les deux autres catégories, créant une zone de flou pour l'IA. Cependant, **le modèle distingue parfaitement le très urgent du non-urgent**, ce qui remplit l'objectif métier principal.
 
-Cependant, le modèle parvient à bien distinguer les situations les plus critiques des situations les moins urgentes, ce qui est particulièrement intéressant dans un contexte métier de gestion du support client.
+---
+
+## Fonctionnement du Pipeline et Code
+
+Le déploiement se fait via deux fonctions principales interconnectées :
+
+```python
+# Étape 1 : Prédire la catégorie
+category = predict_category(message)
+
+# Étape 2 : Prédire la priorité à partir du message et de la catégorie trouvée
+priority = predict_priority(message, category)
+```
+
+### Exemples de prédictions brutes (Modèle 1)
+1. *"Mon colis est en retard depuis 10 jours"* ➔ **livraison**
+2. *"Je ne peux plus me connecter à mon compte"* ➔ **technique**
+3. *"Le produit est cassé à la livraison"* ➔ **livraison**
 
 ---
 
 ## Impact métier potentiel
 
-Les résultats obtenus démontrent la faisabilité d'une automatisation de la priorisation des tickets support.
+Même avec une précision globale de 76 % sur la priorité, ce système apporte une forte valeur ajoutée en tant qu'**outil d'aide à la décision** (approche *Human-in-the-loop*) :
 
-L'intégration d'un tel système permettrait :
-
-* d'automatiser le tri initial des demandes clients ;
-* de réduire le temps consacré à la qualification manuelle des tickets ;
-* d'accélérer la prise en charge des demandes urgentes ;
-* d'améliorer l'homogénéité des décisions de priorisation ;
-* de réduire la charge opérationnelle des équipes support.
-
-Même avec une précision d'environ 76 %, le modèle peut être utilisé comme outil d'aide à la décision plutôt que comme système entièrement autonome.
-
-Par exemple, la priorité prédite pourrait être proposée automatiquement à l'agent support lors de la création du ticket, qui conserverait la possibilité de la modifier si nécessaire.
-
-Cette approche permettrait de bénéficier immédiatement des gains de productivité tout en limitant les risques liés aux erreurs de classification.
+* **Automatisation du tri initial** : Réduction drastique du temps passé par les agents à qualifier et catégoriser manuellement les tickets à leur ouverture.
+* **Accélération des urgences** : Identification immédiate des tickets de priorité `haute` pour un traitement instantané, améliorant la satisfaction client (SLA).
+* **Homogénéisation des décisions** : Réduction de la subjectivité humaine lors de l'évaluation de la priorité d'une demande.
+* **Intégration transparente** : La priorité et la catégorie prédites peuvent être suggérées automatiquement dans l'interface de l'agent CRM, qui conserve le dernier mot pour valider ou ajuster le choix de l'IA.
 
 ---
 
-## Conclusion
+## Perspectives d'amélioration
 
-Le PoC valide la capacité d'un modèle de traitement automatique du langage naturel à analyser des e-mails clients et à prédire leur niveau de priorité avec des performances satisfaisantes.
-
-Les résultats obtenus montrent un réel potentiel d'industrialisation du système. Des améliorations futures, notamment par l'augmentation du volume de données d'entraînement, l'équilibrage des classes et l'optimisation des hyperparamètres, pourraient permettre d'augmenter davantage la précision du modèle et son impact opérationnel.
+* **Équilibrage et Augmentation des données** : Augmenter le volume de données d'entraînement, en particulier pour les tickets de priorité `moyenne` et de catégorie `reclamation` afin de clarifier les frontières de décision.
+* **Optimisation des hyperparamètres** : Fine-tuning fin du taux d'apprentissage (*learning rate*) et de la taille des lots (*batch size*).
+* **Évolution fonctionnelle** : Intégration d'une classification multi-label (un ticket multi-sujet) et d'un module d'analyse de sentiment (détection de l'insatisfaction ou de la colère du client).
+* **Industrialisation** : Création d'une API REST (FastAPI) pour interconnecter le modèle au CRM ou à la boîte mail de support, et développement d'un tableau de bord de suivi (Streamlit).

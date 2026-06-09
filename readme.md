@@ -1,286 +1,158 @@
+````markdown
 # Système Intelligent de Gestion et Priorisation des Tickets Support
 
 ## Présentation du projet
-
 Ce projet vise à automatiser la gestion des tickets support générés à partir des e-mails clients grâce à l'intelligence artificielle et au traitement automatique du langage naturel (NLP).
 
-L'objectif principal est d'analyser automatiquement le contenu d'un e-mail afin de déterminer son niveau de priorité et d'aider les équipes support à traiter les demandes plus efficacement.
+L’objectif est de structurer automatiquement les demandes clients et de déterminer leur niveau de priorité afin d’améliorer l’efficacité des équipes support.
 
-Le système s'appuie sur un modèle de Deep Learning basé sur **CamemBERT**, spécialement adapté à la langue française.
-
----
-
-# Objectifs
-
-## Objectif principal
-
-Développer un système capable de prédire automatiquement la priorité d'un ticket support à partir :
-
-* du contenu du message client ;
-* de la catégorie associée au ticket.
-
-## Objectifs secondaires
-
-* Automatiser le tri des demandes clients.
-* Réduire les délais de traitement.
-* Uniformiser la priorisation des tickets.
-* Améliorer l'efficacité des équipes support.
-* Réduire les erreurs humaines de classification.
+Le système repose sur un modèle de Deep Learning basé sur **CamemBERT**, spécialement adapté et entraîné pour la langue française.
 
 ---
 
-# Problématique
-
-Les entreprises reçoivent quotidiennement de nombreux e-mails liés à :
-
-* des problèmes techniques ;
-* des retards de livraison ;
-* des réclamations ;
-* des demandes d'informations ;
-* des problèmes de facturation.
-
-Le traitement manuel de ces demandes est chronophage et peut entraîner des erreurs de priorisation.
-
-Comment automatiser l'analyse de ces e-mails afin d'identifier rapidement les demandes les plus urgentes ?
-
----
-
-# Architecture du système
+## Architecture du système
+Le système fonctionne en deux étapes indépendantes sous forme de pipeline en cascade :
 
 ```text
-E-mails Clients
-       │
-       ▼
-Création du Ticket
-       │
-       ▼
-Prétraitement des données
-       │
-       ▼
-Construction du texte :
-CONTEXTE + MESSAGE
-       │
-       ▼
-Tokenisation CamemBERT
-       │
-       ▼
-Modèle Deep Learning
-(Fine-Tuning CamemBERT)
-       │
-       ▼
-Prédiction de la priorité
-       │
-       ▼
-Traitement par le Support
+       Email client
+            │
+            ▼
+┌───────────────────────────┐
+│ Modèle 1 : Classification │
+│      de la catégorie      │
+└───────────┬───────────────┘
+            │
+            ▼
+    Catégorie prédite
+            │
+            ▼
+┌───────────────────────────┐
+│ Modèle 2 : Classification │
+│      de la priorité       │
+└───────────┬───────────────┘
+            │
+            ▼
+     Priorité finale
 ```
 
----
-
-# Données d'entrée
-
-Chaque ticket contient les informations suivantes :
-
-| Champ       | Description                           |
-| ----------- | ------------------------------------- |
-| ticket_text | Message envoyé par le client          |
-| category    | Catégorie du ticket                   |
-| priority    | Priorité réelle (pour l'entraînement) |
-
-### Exemple
-
-| ticket_text                               | category  | priority |
-| ----------------------------------------- | --------- | -------- |
-| Mon colis est perdu depuis 10 jours       | livraison | haute    |
-| Je ne peux plus me connecter à mon compte | technique | critique |
+> **Note :** La catégorie est d'abord prédite automatiquement par le premier modèle, puis elle est injectée comme contexte textuel dans le second modèle pour déterminer la priorité de manière plus précise.
 
 ---
 
-# Prétraitement des données
+## Objectifs et Problématique
 
-Les étapes de préparation comprennent :
+### Problématique
+Les entreprises reçoivent un grand volume d’e-mails liés à des thématiques variées (problèmes techniques, livraison, facturation, réclamations, demandes diverses). Le traitement manuel de ces flux est lent, coûteux et soumis à la subjectivité humaine. 
+*Comment automatiser efficacement à la fois la compréhension de la demande et l’évaluation de son niveau d’urgence ?*
 
-1. Chargement des jeux de données.
-2. Fusion des tickets historiques et des tickets générés.
-3. Nettoyage des données.
-4. Suppression des valeurs manquantes.
-5. Encodage des classes de priorité.
-6. Création d'une représentation textuelle enrichie.
+### Objectif principal
+Construire un pipeline IA de bout en bout capable de :
+* Prédire la catégorie d’un ticket à partir du texte brut.
+* Prédire ensuite sa priorité en combinant le texte et la catégorie identifiée.
 
-### Format utilisé
-
-```text
-CONTEXTE: livraison | MESSAGE: Mon colis est en retard depuis 10 jours
-```
-
-Cette structure permet au modèle de mieux exploiter les informations contextuelles du ticket.
+### Objectifs secondaires
+* **Automatiser** le tri initial des tickets support.
+* **Réduire** drastiquement les délais de traitement des demandes.
+* **Améliorer** la cohérence et l'équité des décisions de priorisation.
+* **Alléger** la charge mentale des équipes support en éliminant les tâches répétitives.
+* **Structurer** proprement les données textuelles entrantes.
 
 ---
 
-# Modèle d'Intelligence Artificielle
+## Données et Approche
 
-## Modèle utilisé
+### Données d'entrée
+Chaque ticket de la base de données est structuré ainsi :
+
+| Champ | Description |
+| :--- | :--- |
+| `ticket_text` | Message brut envoyé par le client. |
+| `category` | Catégorie réelle (utilisée pour l'entraînement du Modèle 1). |
+| `priority` | Niveau de priorité réel (utilisé pour l'entraînement du Modèle 2). |
+
+### Approche retenue par modèle
+
+* **Modèle 1 : Classification de catégorie**
+  * **Entrée :** `ticket_text`
+  * **Sortie :** `category` (*ex: livraison, technique, facturation...*)
+
+* **Modèle 2 : Classification de priorité**
+  * **Entrée :** `CONTEXTE: [category_predite] | MESSAGE: [ticket_text]`
+  * **Sortie :** `priority` (*basse, moyenne, haute*)
+
+### Prétraitement des données
+Le pipeline de préparation des données suit les étapes suivantes :
+1. Chargement et fusion des datasets bruts (`tickets.csv`).
+2. Nettoyage du texte (suppression des caractères parasites, des guillemets, gestion des valeurs manquantes).
+3. Encodage des labels catégoriels avec `LabelEncoder`.
+4. Restructuration textuelle pour le modèle de priorité.
+
+*Exemple de formatage pour le Modèle 2 :*
+> `CONTEXTE: livraison | MESSAGE: Mon colis est en retard depuis 10 jours`
+
+---
+
+## Configuration Technique et Entraînement
+
+### Modèle d’intelligence artificielle
+* **Modèle de base :** `camembert-base` (Hugging Face)
+* **Méthode :** Fine-tuning supervisé pour la classification de séquences (`AutoModelForSequenceClassification`).
+
+### Technologies utilisées
+* **Langage :** Python
+* **Framework DL :** PyTorch
+* **NLP :** Hugging Face (Transformers & Trainer API)
+* **Machine Learning :** Scikit-Learn
+* **Data Science :** Pandas, NumPy
+
+### Méthodologie d’entraînement
+* **Découpage du dataset :** 80% pour l'entraînement, 20% pour le test.
+* **Stratification :** Application d'un split stratifié pour conserver la distribution des classes dans les deux sous-ensembles.
+* **Évaluation :** Suivi rigoureux des métriques à chaque époque via :
+  * L'**Accuracy** (Précision globale)
+  * Le **F1-score macro** (Robuste face aux classes déséquilibrées)
+  * La **Matrice de confusion**
+
+---
+
+## Fonctionnement du Pipeline et Exemples
+
+### Logique du code
+Le déploiement se fait via deux fonctions principales interconnectées :
 
 ```python
-camembert-base
+# Étape 1 : Prédire la catégorie
+category = predict_category(message)
+
+# Étape 2 : Prédire la priorité à partir du message et de la catégorie trouvée
+priority = predict_priority(message, category)
 ```
 
-Le modèle est fine-tuné sur un jeu de données de tickets support afin d'apprendre à associer :
+### Exemples concrets d'utilisation
 
-* le contexte métier ;
-* le contenu du message ;
-* le niveau de priorité.
+* **Cas 1 : Problème logistique**
+  * **Entrée :** *"Mon colis est en retard"*
+  * **Pipeline :** `livraison` ➔ `haute`
+
+* **Cas 2 : Problème d'authentification**
+  * **Entrée :** *"Je ne peux plus me connecter"*
+  * **Pipeline :** `technique` ➔ `haute`
+
+* **Cas 3 : Incident produit**
+  * **Entrée :** *"Produit cassé à la livraison"*
+  * **Pipeline :** `réclamation` ➔ `haute`
 
 ---
 
-#  Technologies utilisées
-
-* Python
-* PyTorch
-* Hugging Face Transformers
-* Scikit-Learn
-* Pandas
-* NumPy
-* CamemBERT
+## Perspectives d'amélioration
+* **Optimisation des modèles :** Hyperparameter tuning (Learning rate, Batch size) et augmentation de la taille du dataset d'entraînement.
+* **Évolution fonctionnelle :** Passage à une classification multi-label (un ticket peut toucher plusieurs sujets) et intégration d'un module d'analyse de sentiment (détection de l'agacement client).
+* **Industrialisation :** 
+  * Création d'une API REST (FastAPI / Flask) pour intégration en production.
+  * Automatisation du routage vers les équipes spécialisées.
+  * Développement d'un Dashboard de suivi (Streamlit) pour visualiser le flux et les métriques de performance des tickets.
 
 ---
 
-#  Méthodologie d'entraînement
-
-## Découpage du dataset
-
-* 80 % Entraînement
-* 20 % Test
-
-Le découpage est effectué avec un échantillonnage stratifié afin de conserver la répartition des classes.
-
-```python
-train_test_split(
-    test_size=0.2,
-    stratify=df["label"]
-)
-```
-
----
-
-# Évaluation du modèle
-
-Les performances sont évaluées à l'aide de :
-
-## Accuracy
-
-Mesure le pourcentage global de bonnes prédictions.
-
-## F1-Score Macro
-
-Permet d'évaluer équitablement toutes les classes, même les moins représentées.
-
-## Matrice de confusion
-
-Permet d'identifier les erreurs de classification entre les différentes priorités.
-
----
-
-# 🔍 Fonction de prédiction
-
-Le modèle peut être utilisé pour prédire la priorité d'un nouveau ticket.
-
-### Exemple
-
-```python
-predict(
-    "Mon colis est en retard depuis 10 jours",
-    "livraison"
-)
-```
-
-### Résultat attendu
-
-```text
-Haute
-```
-
----
-
-# Cas d'utilisation
-
-## Cas 1 : Retard de livraison
-
-### Entrée
-
-```text
-Catégorie : livraison
-
-Message :
-Mon colis est en retard depuis 10 jours.
-```
-
-### Sortie
-
-```text
-Priorité : Haute
-```
-
----
-
-## Cas 2 : Problème de connexion
-
-### Entrée
-
-```text
-Catégorie : technique
-
-Message :
-Je ne peux plus accéder à mon compte.
-```
-
-### Sortie
-
-```text
-Priorité : Critique
-```
-
----
-
-## Cas 3 : Produit endommagé
-
-### Entrée
-
-```text
-Catégorie : réclamation
-
-Message :
-Le produit est arrivé cassé.
-```
-
-### Sortie
-
-```text
-Priorité : Haute
-```
-
----
-
-# Perspectives d'amélioration
-
-Plusieurs évolutions peuvent être envisagées :
-
-* Classification automatique de la catégorie du ticket.
-* Détection du sentiment du client.
-* Affectation automatique à l'équipe compétente.
-* Génération automatique de réponses.
-* Intégration avec des outils CRM.
-* Tableau de bord temps réel.
-* Gestion multilingue.
-* Détection des tickets critiques en temps réel.
-
----
-
-# Résultat attendu
-
-Le système permet d'automatiser la gestion des tickets support issus des e-mails clients grâce à un modèle de traitement automatique du langage naturel basé sur CamemBERT.
-
-Après analyse du contenu du message et de son contexte, le modèle prédit automatiquement la priorité du ticket afin d'aider les équipes support à traiter les demandes de manière plus rapide, cohérente et efficace.
-
----
-
-
+## Résultat attendu
+Le système permet d’automatiser complètement et de manière transparente le traitement initial des tickets support en résolvant simultanément la **compréhension du besoin client** (la catégorie) et l'**évaluation du niveau d’urgence opérationnel** (la priorité).

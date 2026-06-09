@@ -1,0 +1,501 @@
+ticket_text,category,priority
+Mon colis est bloqué depuis une semaine à la plateforme.  Je commence à perdre patience.,livraison,haute
+Vous m'avez remboursé sous forme d'avoir mais j'exige un virement bancaire.  C'est très urgent.,remboursement,haute
+Le livreur a déposé le colis sur le paillasson sans mon accord.  Pouvez-vous m'aider ?,livraison,basse
+Mon colis est bloqué depuis une semaine à la plateforme.  Pouvez-vous m'aider ?,livraison,haute
+Vous m'avez remboursé sous forme d'avoir mais j'exige un virement bancaire.  J'attends votre retour.,remboursement,moyenne
+Proposez-vous des facilités de paiement ou des règlements en 3x sans frais ?  J'attends votre retour.,information,basse
+L'appareil dégage une odeur de brûlé très dangereuse après 5 minutes.  Quelqu'un peut regarder mon dossier ?,reclamation,haute
+Je souhaite changer l'adresse de livraison mais la commande est en transit.  C'est inadmissible.,livraison,haute
+Le code de validation par SMS n'arrive jamais sur mon téléphone.  C'est très urgent.,technique,haute
+Est-ce que vous remboursez les frais de retour si le produit est défectueux ?  Pouvez-vous m'aider ?,remboursement,moyenne
+Le service client au téléphone a été d'une impolitesse intolérable.  Cordialement.,reclamation,haute
+J'aimerais savoir si ce modèle sera bientôt de retour en stock.,information,basse
+Le colis a été jeté par-dessus le portail et a brisé l'objet à l'intérieur.  Pouvez-vous m'aider ?,reclamation,haute
+Le livreur a déposé le colis sur le paillasson sans mon accord.  Je commence à perdre patience.,livraison,basse
+Proposez-vous des facilités de paiement ou des règlements en 3x sans frais ?  Pouvez-vous m'aider ?,information,basse
+Le colis est arrivé déchiré et le produit est abîmé.  Je commence à perdre patience.,livraison,moyenne
+Le montant remboursé sur ma carte de crédit ne correspond pas à ma facture.  C'est inadmissible.,remboursement,haute
+L'interface est d'une lenteur extrême depuis la mise à jour d'hier.  Cordialement.,technique,moyenne
+"Le plugin de paiement refuse toutes les cartes bancaires, ça bug.  Merci de me répondre rapidement.",technique,haute
+Combien de temps ai-je pour aller chercher mon colis au bureau de poste ?  C'est très urgent.,livraison,haute
+Proposez-vous des facilités de paiement ou des règlements en 3x sans frais ?  C'est très urgent.,information,basse
+Votre technicien est venu chez moi mais n'a absolument rien réparé.  Je commence à perdre patience.,reclamation,moyenne
+L'application mobile crash systématiquement dès que je tente de me connecter.  Merci de me répondre rapidement.,technique,haute
+Est-il possible d'être livré en point relais plutôt qu'à domicile ?  C'est inadmissible.,livraison,haute
+Je ne reçois aucun e-mail pour réinitialiser mon mot de passe oublié.  Merci de me répondre rapidement.,technique,haute
+Je souhaite exercer mon droit de rétractation de 14 jours.  C'est inadmissible.,remboursement,haute
+Publicité mensongère ! Les caractéristiques réelles ne correspondent pas au site.  Je commence à perdre patience.,reclamation,moyenne
+Mon compte PayPal n'a toujours pas été recrédité après mon retour.  J'attends votre retour.,remboursement,basse
+Quelle est la durée de la garantie constructeur sur cet appareil ?  C'est bloqué.,information,basse
+Je vais immédiatement signaler vos pratiques à une association de consommateurs.  Merci de me répondre rapidement.,reclamation,moyenne
+Est-ce que ce logiciel est pleinement compatible avec l'écosystème Mac ?  Pouvez-vous m'aider ?,information,basse
+Le livreur n'a pas sonné et a mis un avis de passage directement.  C'est très urgent.,livraison,haute
+"J'ai été débité deux fois pour le même achat, merci de me rembourser l'écart.  C'est bloqué.",remboursement,haute
+Le transporteur a perdu mon colis d'après leur service client.  C'est inadmissible.,livraison,haute
+Est-ce que ce logiciel est pleinement compatible avec l'écosystème Mac ?  J'attends votre retour.,information,basse
+Le bouton de validation reste grisé et m'empêche de finir mon inscription.,technique,moyenne
+J'aimerais savoir si ce modèle sera bientôt de retour en stock.  Cordialement.,information,basse
+Le suivi du transporteur indique livré mais je n'ai absolument rien.  C'est inadmissible.,livraison,haute
+Je souhaite exercer mon droit de rétractation de 14 jours.,remboursement,basse
+Est-ce que votre magasin physique est ouvert les jours fériés ?  J'attends votre retour.,information,basse
+Le suivi du transporteur indique livré mais je n'ai absolument rien.  J'attends votre retour.,livraison,moyenne
+Est-ce que vous remboursez les frais de retour si le produit est défectueux ?  C'est très urgent.,remboursement,haute
+Où puis-je télécharger le manuel d'utilisation complet en version PDF ?,information,basse
+Quels sont les documents obligatoires pour valider mon compte pro ?  Quelqu'un peut regarder mon dossier ?,information,basse
+Le livreur n'a pas sonné et a mis un avis de passage directement.  Cordialement.,livraison,basse
+J'ai renvoyé l'article il y a deux semaines et toujours pas de remboursement.  Merci de me répondre rapidement.,remboursement,moyenne
+Je n'ai pas reçu le code de retrait pour mon casier de livraison.  Pouvez-vous m'aider ?,livraison,moyenne
+Je souhaite exercer mon droit de rétractation de 14 jours.  J'attends votre retour.,remboursement,moyenne
+Le bouton de validation reste grisé et m'empêche de finir mon inscription.  C'est bloqué.,technique,haute
+L'appareil dégage une odeur de brûlé très dangereuse après 5 minutes.  J'attends votre retour.,reclamation,moyenne
+Mon compte utilisateur a été bloqué pour des raisons de sécurité inconnues.  Cordialement.,technique,haute
+Le colis a été jeté par-dessus le portail et a brisé l'objet à l'intérieur.  Quelqu'un peut regarder mon dossier ?,reclamation,moyenne
+Vous m'avez remboursé sous forme d'avoir mais j'exige un virement bancaire.  Pouvez-vous m'aider ?,remboursement,basse
+Combien de temps ai-je pour aller chercher mon colis au bureau de poste ?  J'attends votre retour.,livraison,moyenne
+Proposez-vous des facilités de paiement ou des règlements en 3x sans frais ?,information,basse
+Mon colis est bloqué depuis une semaine à la plateforme.  Merci de me répondre rapidement.,livraison,haute
+Mon colis est bloqué depuis une semaine à la plateforme.  Cordialement.,livraison,haute
+Le livreur a déposé le colis sur le paillasson sans mon accord.  Merci de me répondre rapidement.,livraison,basse
+L'appareil dégage une odeur de brûlé très dangereuse après 5 minutes.  J'attends votre retour.,reclamation,moyenne
+Je voudrais savoir de quels matériaux est composé ce modèle de vêtement.  Quelqu'un peut regarder mon dossier ?,information,basse
+Je souhaite exercer mon droit de rétractation de 14 jours.  C'est inadmissible.,remboursement,haute
+Le montant remboursé sur ma carte de crédit ne correspond pas à ma facture.  Pouvez-vous m'aider ?,remboursement,basse
+Mon compte utilisateur a été bloqué pour des raisons de sécurité inconnues.  C'est inadmissible.,technique,haute
+"C'est une honte, le produit reçu est visiblement d'occasion et plein de rayures.  Pouvez-vous m'aider ?",reclamation,haute
+Le transporteur a perdu mon colis d'après leur service client.  Cordialement.,livraison,moyenne
+Vous m'avez remboursé sous forme d'avoir mais j'exige un virement bancaire.  Merci de me répondre rapidement.,remboursement,basse
+"J'ai été débité deux fois pour le même achat, merci de me rembourser l'écart.  C'est très urgent.",remboursement,haute
+L'interface est d'une lenteur extrême depuis la mise à jour d'hier.  Merci de me répondre rapidement.,technique,moyenne
+Le colis a été jeté par-dessus le portail et a brisé l'objet à l'intérieur.  Pouvez-vous m'aider ?,reclamation,moyenne
+Quels sont vos tarifs exacts pour un abonnement annuel professionnel ?  Pouvez-vous m'aider ?,information,basse
+Je veux annuler ma commande immédiatement et récupérer mon argent.  C'est inadmissible.,remboursement,haute
+Vous continuez à me prélever alors que j'ai résilié mon abonnement le mois dernier.  Merci de me répondre rapidement.,reclamation,haute
+Je souhaite changer l'adresse de livraison mais la commande est en transit.  C'est inadmissible.,livraison,haute
+Le transporteur a perdu mon colis d'après leur service client.  Je commence à perdre patience.,livraison,basse
+Mon compte utilisateur a été bloqué pour des raisons de sécurité inconnues.  J'attends votre retour.,technique,haute
+Publicité mensongère ! Les caractéristiques réelles ne correspondent pas au site.  Merci de me répondre rapidement.,reclamation,haute
+J'ai renvoyé l'article il y a deux semaines et toujours pas de remboursement.  C'est bloqué.,remboursement,haute
+Quels sont vos tarifs exacts pour un abonnement annuel professionnel ?  Cordialement.,information,basse
+Mon colis est bloqué depuis une semaine à la plateforme.  C'est bloqué.,livraison,haute
+Le colis a été jeté par-dessus le portail et a brisé l'objet à l'intérieur.  J'attends votre retour.,reclamation,moyenne
+Le livreur a déposé le colis sur le paillasson sans mon accord.  Pouvez-vous m'aider ?,livraison,moyenne
+Combien de temps ai-je pour aller chercher mon colis au bureau de poste ?  Pouvez-vous m'aider ?,livraison,moyenne
+Le service client au téléphone a été d'une impolitesse intolérable.  C'est bloqué.,reclamation,haute
+"Le produit est tombé en panne au bout de 2 jours, je refuse l'échange, je veux l'argent.  C'est bloqué.",remboursement,haute
+Combien de temps ai-je pour aller chercher mon colis au bureau de poste ?  Pouvez-vous m'aider ?,livraison,basse
+Je voudrais savoir de quels matériaux est composé ce modèle de vêtement.  J'attends votre retour.,information,basse
+Le code de validation par SMS n'arrive jamais sur mon téléphone.  Merci de me répondre rapidement.,technique,haute
+La transaction de remboursement a échoué d'après mon espace client.  C'est inadmissible.,remboursement,haute
+La transaction de remboursement a échoué d'après mon espace client.  Quelqu'un peut regarder mon dossier ?,remboursement,basse
+Mon colis est bloqué depuis une semaine à la plateforme.  Quelqu'un peut regarder mon dossier ?,livraison,haute
+Je voudrais savoir de quels matériaux est composé ce modèle de vêtement.  Pouvez-vous m'aider ?,information,basse
+Le livreur a déposé le colis sur le paillasson sans mon accord.  Merci de me répondre rapidement.,livraison,basse
+Est-ce que vous remboursez les frais de retour si le produit est défectueux ?  Pouvez-vous m'aider ?,remboursement,moyenne
+Le code de validation par SMS n'arrive jamais sur mon téléphone.  C'est très urgent.,technique,haute
+Le colis a été jeté par-dessus le portail et a brisé l'objet à l'intérieur.  Je commence à perdre patience.,reclamation,moyenne
+J'aimerais savoir si ce modèle sera bientôt de retour en stock.  Pouvez-vous m'aider ?,information,basse
+La transaction de remboursement a échoué d'après mon espace client.  Pouvez-vous m'aider ?,remboursement,moyenne
+Est-ce que votre magasin physique est ouvert les jours fériés ?  Je commence à perdre patience.,information,basse
+Je rencontre une erreur réseau fatale lors de la synchronisation de mes données.  Merci de me répondre rapidement.,technique,haute
+La transaction de remboursement a échoué d'après mon espace client.  J'attends votre retour.,remboursement,basse
+L'application mobile crash systématiquement dès que je tente de me connecter.  Pouvez-vous m'aider ?,technique,haute
+Il manque la moitié des pièces et toute la visserie dans le carton d'origine.,reclamation,moyenne
+Le site internet affiche une erreur 500 au moment de valider le paiement.  Je commence à perdre patience.,technique,haute
+Je souhaite exercer mon droit de rétractation de 14 jours.  J'attends votre retour.,remboursement,basse
+Quels sont vos tarifs exacts pour un abonnement annuel professionnel ?  Pouvez-vous m'aider ?,information,basse
+Je souhaite changer l'adresse de livraison mais la commande est en transit.  J'attends votre retour.,livraison,moyenne
+Je rencontre une erreur réseau fatale lors de la synchronisation de mes données.  J'attends votre retour.,technique,moyenne
+Publicité mensongère ! Les caractéristiques réelles ne correspondent pas au site.,reclamation,haute
+L'application mobile crash systématiquement dès que je tente de me connecter.  Cordialement.,technique,haute
+Vous m'avez remboursé sous forme d'avoir mais j'exige un virement bancaire.  Pouvez-vous m'aider ?,remboursement,basse
+Quelle est la durée de la garantie constructeur sur cet appareil ?  C'est bloqué.,information,basse
+Vous m'avez remboursé sous forme d'avoir mais j'exige un virement bancaire.  C'est très urgent.,remboursement,haute
+"J'ai été débité deux fois pour le même achat, merci de me rembourser l'écart.",remboursement,haute
+Est-ce que vous remboursez les frais de retour si le produit est défectueux ?  C'est inadmissible.,remboursement,haute
+La transaction de remboursement a échoué d'après mon espace client.  C'est très urgent.,remboursement,haute
+Le transporteur a perdu mon colis d'après leur service client.,livraison,basse
+Vous m'avez remboursé sous forme d'avoir mais j'exige un virement bancaire.  Quelqu'un peut regarder mon dossier ?,remboursement,basse
+Impossible de charger les images ou les fiches produits ce matin.  Merci de me répondre rapidement.,technique,moyenne
+"J'ai été débité deux fois pour le même achat, merci de me rembourser l'écart.  Cordialement.",remboursement,haute
+Je ne reçois aucun e-mail pour réinitialiser mon mot de passe oublié.  Je commence à perdre patience.,technique,haute
+Quelle est la durée de la garantie constructeur sur cet appareil ?  J'attends votre retour.,information,basse
+L'application mobile crash systématiquement dès que je tente de me connecter.  Pouvez-vous m'aider ?,technique,haute
+Le site internet affiche une erreur 500 au moment de valider le paiement.  C'est bloqué.,technique,haute
+L'application mobile crash systématiquement dès que je tente de me connecter.  Pouvez-vous m'aider ?,technique,haute
+Quelle est la durée de la garantie constructeur sur cet appareil ?  Cordialement.,information,basse
+Mon compte utilisateur a été bloqué pour des raisons de sécurité inconnues.  C'est bloqué.,technique,haute
+Pouvez-vous me donner les dimensions et le poids précis de cet article ?  C'est inadmissible.,information,basse
+Proposez-vous des facilités de paiement ou des règlements en 3x sans frais ?  Je commence à perdre patience.,information,basse
+Le transporteur a perdu mon colis d'après leur service client.,livraison,moyenne
+Mon compte utilisateur a été bloqué pour des raisons de sécurité inconnues.  Pouvez-vous m'aider ?,technique,haute
+Je rencontre une erreur réseau fatale lors de la synchronisation de mes données.  Cordialement.,technique,moyenne
+Le bouton de validation reste grisé et m'empêche de finir mon inscription.  Je commence à perdre patience.,technique,haute
+Mon compte utilisateur a été bloqué pour des raisons de sécurité inconnues.  Je commence à perdre patience.,technique,haute
+Est-ce que votre magasin physique est ouvert les jours fériés ?  Merci de me répondre rapidement.,information,basse
+Votre technicien est venu chez moi mais n'a absolument rien réparé.  C'est très urgent.,reclamation,haute
+Je voudrais savoir de quels matériaux est composé ce modèle de vêtement.  Je commence à perdre patience.,information,basse
+Le colis a été jeté par-dessus le portail et a brisé l'objet à l'intérieur.,reclamation,haute
+Impossible de charger les images ou les fiches produits ce matin.  C'est inadmissible.,technique,haute
+Je voudrais savoir de quels matériaux est composé ce modèle de vêtement.  Cordialement.,information,basse
+Vous continuez à me prélever alors que j'ai résilié mon abonnement le mois dernier.  Quelqu'un peut regarder mon dossier ?,reclamation,moyenne
+Est-ce que ce logiciel est pleinement compatible avec l'écosystème Mac ?  C'est très urgent.,information,basse
+Le suivi du transporteur indique livré mais je n'ai absolument rien.  J'attends votre retour.,livraison,basse
+Le colis est arrivé déchiré et le produit est abîmé.  Je commence à perdre patience.,livraison,moyenne
+Je veux annuler ma commande immédiatement et récupérer mon argent.,remboursement,moyenne
+Je souhaite exercer mon droit de rétractation de 14 jours.  C'est bloqué.,remboursement,haute
+Je n'ai pas reçu le code de retrait pour mon casier de livraison.  C'est inadmissible.,livraison,haute
+Proposez-vous des facilités de paiement ou des règlements en 3x sans frais ?  C'est inadmissible.,information,basse
+Votre technicien est venu chez moi mais n'a absolument rien réparé.  Merci de me répondre rapidement.,reclamation,moyenne
+Le livreur n'a pas sonné et a mis un avis de passage directement.  C'est inadmissible.,livraison,haute
+Je veux annuler ma commande immédiatement et récupérer mon argent.  J'attends votre retour.,remboursement,basse
+Le livreur a déposé le colis sur le paillasson sans mon accord.  Merci de me répondre rapidement.,livraison,moyenne
+Publicité mensongère ! Les caractéristiques réelles ne correspondent pas au site.  Quelqu'un peut regarder mon dossier ?,reclamation,haute
+Je demande à parler de toute urgence à un responsable ou au directeur du SAV.  J'attends votre retour.,reclamation,haute
+Est-ce que ce logiciel est pleinement compatible avec l'écosystème Mac ?  C'est très urgent.,information,basse
+Vous continuez à me prélever alors que j'ai résilié mon abonnement le mois dernier.  Je commence à perdre patience.,reclamation,moyenne
+Le bouton de validation reste grisé et m'empêche de finir mon inscription.  Quelqu'un peut regarder mon dossier ?,technique,moyenne
+L'interface est d'une lenteur extrême depuis la mise à jour d'hier.  Pouvez-vous m'aider ?,technique,haute
+La transaction de remboursement a échoué d'après mon espace client.  Cordialement.,remboursement,basse
+Pouvez-vous me donner les dimensions et le poids précis de cet article ?  C'est très urgent.,information,basse
+Vous m'avez remboursé sous forme d'avoir mais j'exige un virement bancaire.  C'est inadmissible.,remboursement,haute
+Vous m'avez remboursé sous forme d'avoir mais j'exige un virement bancaire.  Pouvez-vous m'aider ?,remboursement,basse
+Je vais immédiatement signaler vos pratiques à une association de consommateurs.  J'attends votre retour.,reclamation,haute
+"C'est une honte, le produit reçu est visiblement d'occasion et plein de rayures.  Merci de me répondre rapidement.",reclamation,haute
+Votre technicien est venu chez moi mais n'a absolument rien réparé.  C'est bloqué.,reclamation,haute
+Combien de temps ai-je pour aller chercher mon colis au bureau de poste ?  C'est inadmissible.,livraison,haute
+"C'est une honte, le produit reçu est visiblement d'occasion et plein de rayures.  Cordialement.",reclamation,haute
+Mon compte utilisateur a été bloqué pour des raisons de sécurité inconnues.  C'est inadmissible.,technique,haute
+Où puis-je télécharger le manuel d'utilisation complet en version PDF ?  C'est bloqué.,information,basse
+Je souhaite exercer mon droit de rétractation de 14 jours.  Merci de me répondre rapidement.,remboursement,basse
+Vous continuez à me prélever alors que j'ai résilié mon abonnement le mois dernier.,reclamation,haute
+Mon compte utilisateur a été bloqué pour des raisons de sécurité inconnues.  C'est très urgent.,technique,haute
+Publicité mensongère ! Les caractéristiques réelles ne correspondent pas au site.  C'est bloqué.,reclamation,haute
+Quels sont vos tarifs exacts pour un abonnement annuel professionnel ?  C'est inadmissible.,information,basse
+Je voudrais savoir de quels matériaux est composé ce modèle de vêtement.,information,basse
+Le transporteur a perdu mon colis d'après leur service client.  C'est très urgent.,livraison,haute
+Publicité mensongère ! Les caractéristiques réelles ne correspondent pas au site.,reclamation,haute
+Je vais immédiatement signaler vos pratiques à une association de consommateurs.  Merci de me répondre rapidement.,reclamation,haute
+"Le plugin de paiement refuse toutes les cartes bancaires, ça bug.  C'est inadmissible.",technique,haute
+Mon compte utilisateur a été bloqué pour des raisons de sécurité inconnues.  Je commence à perdre patience.,technique,haute
+Je n'ai pas reçu le code de retrait pour mon casier de livraison.,livraison,moyenne
+Impossible de charger les images ou les fiches produits ce matin.  Pouvez-vous m'aider ?,technique,moyenne
+Le colis est arrivé déchiré et le produit est abîmé.  Merci de me répondre rapidement.,livraison,moyenne
+Est-ce que votre magasin physique est ouvert les jours fériés ?  Merci de me répondre rapidement.,information,basse
+Je souhaite exercer mon droit de rétractation de 14 jours.  Pouvez-vous m'aider ?,remboursement,moyenne
+Il manque la moitié des pièces et toute la visserie dans le carton d'origine.  Cordialement.,reclamation,moyenne
+Je voudrais savoir de quels matériaux est composé ce modèle de vêtement.  Pouvez-vous m'aider ?,information,basse
+La transaction de remboursement a échoué d'après mon espace client.  Pouvez-vous m'aider ?,remboursement,moyenne
+Je rencontre une erreur réseau fatale lors de la synchronisation de mes données.  C'est inadmissible.,technique,haute
+L'appareil dégage une odeur de brûlé très dangereuse après 5 minutes.  Pouvez-vous m'aider ?,reclamation,moyenne
+Le suivi du transporteur indique livré mais je n'ai absolument rien.  C'est bloqué.,livraison,haute
+Combien de temps ai-je pour aller chercher mon colis au bureau de poste ?,livraison,basse
+Quelle est la durée de la garantie constructeur sur cet appareil ?  Cordialement.,information,basse
+Le livreur a déposé le colis sur le paillasson sans mon accord.  Cordialement.,livraison,moyenne
+Vous continuez à me prélever alors que j'ai résilié mon abonnement le mois dernier.  Pouvez-vous m'aider ?,reclamation,haute
+L'interface est d'une lenteur extrême depuis la mise à jour d'hier.  C'est très urgent.,technique,haute
+Publicité mensongère ! Les caractéristiques réelles ne correspondent pas au site.  J'attends votre retour.,reclamation,haute
+Où puis-je télécharger le manuel d'utilisation complet en version PDF ?  Quelqu'un peut regarder mon dossier ?,information,basse
+Votre technicien est venu chez moi mais n'a absolument rien réparé.  C'est bloqué.,reclamation,haute
+"Le plugin de paiement refuse toutes les cartes bancaires, ça bug.  Merci de me répondre rapidement.",technique,moyenne
+L'interface est d'une lenteur extrême depuis la mise à jour d'hier.  Merci de me répondre rapidement.,technique,haute
+Je voudrais savoir de quels matériaux est composé ce modèle de vêtement.  C'est inadmissible.,information,basse
+L'application mobile crash systématiquement dès que je tente de me connecter.  Quelqu'un peut regarder mon dossier ?,technique,haute
+Le site internet affiche une erreur 500 au moment de valider le paiement.  Quelqu'un peut regarder mon dossier ?,technique,haute
+Est-ce que vous remboursez les frais de retour si le produit est défectueux ?  Je commence à perdre patience.,remboursement,basse
+Je rencontre une erreur réseau fatale lors de la synchronisation de mes données.  Je commence à perdre patience.,technique,moyenne
+Proposez-vous des facilités de paiement ou des règlements en 3x sans frais ?  Pouvez-vous m'aider ?,information,basse
+"J'ai été débité deux fois pour le même achat, merci de me rembourser l'écart.  Quelqu'un peut regarder mon dossier ?",remboursement,haute
+Proposez-vous des facilités de paiement ou des règlements en 3x sans frais ?  Quelqu'un peut regarder mon dossier ?,information,basse
+Vous continuez à me prélever alors que j'ai résilié mon abonnement le mois dernier.,reclamation,moyenne
+Impossible de charger les images ou les fiches produits ce matin.  C'est inadmissible.,technique,haute
+La transaction de remboursement a échoué d'après mon espace client.  C'est bloqué.,remboursement,haute
+L'interface est d'une lenteur extrême depuis la mise à jour d'hier.  J'attends votre retour.,technique,haute
+Le colis a été jeté par-dessus le portail et a brisé l'objet à l'intérieur.  Cordialement.,reclamation,haute
+Il manque la moitié des pièces et toute la visserie dans le carton d'origine.  Je commence à perdre patience.,reclamation,haute
+Le montant remboursé sur ma carte de crédit ne correspond pas à ma facture.  Merci de me répondre rapidement.,remboursement,basse
+Le livreur a déposé le colis sur le paillasson sans mon accord.  C'est très urgent.,livraison,haute
+Vous m'avez remboursé sous forme d'avoir mais j'exige un virement bancaire.  Quelqu'un peut regarder mon dossier ?,remboursement,basse
+Où puis-je télécharger le manuel d'utilisation complet en version PDF ?  C'est bloqué.,information,basse
+Je ne reçois aucun e-mail pour réinitialiser mon mot de passe oublié.  Merci de me répondre rapidement.,technique,haute
+Est-ce que vous remboursez les frais de retour si le produit est défectueux ?  C'est très urgent.,remboursement,haute
+L'application mobile crash systématiquement dès que je tente de me connecter.  J'attends votre retour.,technique,haute
+La transaction de remboursement a échoué d'après mon espace client.,remboursement,moyenne
+J'aimerais savoir si ce modèle sera bientôt de retour en stock.  C'est très urgent.,information,basse
+Le service client au téléphone a été d'une impolitesse intolérable.,reclamation,haute
+Vous continuez à me prélever alors que j'ai résilié mon abonnement le mois dernier.  Quelqu'un peut regarder mon dossier ?,reclamation,haute
+J'ai renvoyé l'article il y a deux semaines et toujours pas de remboursement.  Je commence à perdre patience.,remboursement,basse
+Le livreur n'a pas sonné et a mis un avis de passage directement.  C'est inadmissible.,livraison,haute
+Le service client au téléphone a été d'une impolitesse intolérable.  C'est bloqué.,reclamation,haute
+Je souhaite changer l'adresse de livraison mais la commande est en transit.  C'est très urgent.,livraison,haute
+J'aimerais savoir si ce modèle sera bientôt de retour en stock.  Pouvez-vous m'aider ?,information,basse
+Le montant remboursé sur ma carte de crédit ne correspond pas à ma facture.  J'attends votre retour.,remboursement,basse
+Je voudrais savoir de quels matériaux est composé ce modèle de vêtement.  C'est bloqué.,information,basse
+Mon compte PayPal n'a toujours pas été recrédité après mon retour.  C'est inadmissible.,remboursement,haute
+Vous continuez à me prélever alors que j'ai résilié mon abonnement le mois dernier.  Je commence à perdre patience.,reclamation,haute
+Je rencontre une erreur réseau fatale lors de la synchronisation de mes données.  C'est bloqué.,technique,haute
+Combien de temps ai-je pour aller chercher mon colis au bureau de poste ?  Pouvez-vous m'aider ?,livraison,moyenne
+La transaction de remboursement a échoué d'après mon espace client.  Pouvez-vous m'aider ?,remboursement,moyenne
+Je veux annuler ma commande immédiatement et récupérer mon argent.  J'attends votre retour.,remboursement,moyenne
+J'ai renvoyé l'article il y a deux semaines et toujours pas de remboursement.  C'est inadmissible.,remboursement,haute
+Je demande à parler de toute urgence à un responsable ou au directeur du SAV.  Quelqu'un peut regarder mon dossier ?,reclamation,haute
+Le colis est arrivé déchiré et le produit est abîmé.  Je commence à perdre patience.,livraison,basse
+Le service client au téléphone a été d'une impolitesse intolérable.  Merci de me répondre rapidement.,reclamation,haute
+Proposez-vous des facilités de paiement ou des règlements en 3x sans frais ?  C'est inadmissible.,information,basse
+Le livreur a déposé le colis sur le paillasson sans mon accord.  Merci de me répondre rapidement.,livraison,moyenne
+Le site internet affiche une erreur 500 au moment de valider le paiement.  Pouvez-vous m'aider ?,technique,haute
+Je souhaite changer l'adresse de livraison mais la commande est en transit.  Je commence à perdre patience.,livraison,basse
+Le service client au téléphone a été d'une impolitesse intolérable.  Quelqu'un peut regarder mon dossier ?,reclamation,haute
+Il manque la moitié des pièces et toute la visserie dans le carton d'origine.  J'attends votre retour.,reclamation,haute
+Le service client au téléphone a été d'une impolitesse intolérable.  C'est bloqué.,reclamation,haute
+Le transporteur a perdu mon colis d'après leur service client.  Cordialement.,livraison,basse
+Le livreur n'a pas sonné et a mis un avis de passage directement.  Merci de me répondre rapidement.,livraison,moyenne
+Je rencontre une erreur réseau fatale lors de la synchronisation de mes données.,technique,moyenne
+Le colis a été jeté par-dessus le portail et a brisé l'objet à l'intérieur.  Quelqu'un peut regarder mon dossier ?,reclamation,haute
+"Le produit est tombé en panne au bout de 2 jours, je refuse l'échange, je veux l'argent.  C'est inadmissible.",remboursement,haute
+Le service client au téléphone a été d'une impolitesse intolérable.  Quelqu'un peut regarder mon dossier ?,reclamation,haute
+Je vais immédiatement signaler vos pratiques à une association de consommateurs.  Cordialement.,reclamation,moyenne
+Est-ce que vous remboursez les frais de retour si le produit est défectueux ?  C'est inadmissible.,remboursement,haute
+Il manque la moitié des pièces et toute la visserie dans le carton d'origine.  C'est inadmissible.,reclamation,haute
+Quels sont vos tarifs exacts pour un abonnement annuel professionnel ?  Quelqu'un peut regarder mon dossier ?,information,basse
+Est-il possible d'être livré en point relais plutôt qu'à domicile ?  Je commence à perdre patience.,livraison,basse
+Le transporteur a perdu mon colis d'après leur service client.  J'attends votre retour.,livraison,moyenne
+Est-ce que ce logiciel est pleinement compatible avec l'écosystème Mac ?  C'est inadmissible.,information,basse
+Le colis est arrivé déchiré et le produit est abîmé.  J'attends votre retour.,livraison,basse
+Est-ce que ce logiciel est pleinement compatible avec l'écosystème Mac ?  Quelqu'un peut regarder mon dossier ?,information,basse
+Le colis est arrivé déchiré et le produit est abîmé.  Je commence à perdre patience.,livraison,moyenne
+L'interface est d'une lenteur extrême depuis la mise à jour d'hier.  Quelqu'un peut regarder mon dossier ?,technique,moyenne
+Combien de temps ai-je pour aller chercher mon colis au bureau de poste ?  Merci de me répondre rapidement.,livraison,moyenne
+Le bouton de validation reste grisé et m'empêche de finir mon inscription.,technique,haute
+Le colis est arrivé déchiré et le produit est abîmé.  Pouvez-vous m'aider ?,livraison,basse
+Je souhaite changer l'adresse de livraison mais la commande est en transit.  Quelqu'un peut regarder mon dossier ?,livraison,basse
+J'aimerais savoir si ce modèle sera bientôt de retour en stock.  C'est inadmissible.,information,basse
+Vous continuez à me prélever alors que j'ai résilié mon abonnement le mois dernier.  Merci de me répondre rapidement.,reclamation,haute
+Est-ce que votre magasin physique est ouvert les jours fériés ?  C'est inadmissible.,information,basse
+"Le produit est tombé en panne au bout de 2 jours, je refuse l'échange, je veux l'argent.  J'attends votre retour.",remboursement,moyenne
+Le suivi du transporteur indique livré mais je n'ai absolument rien.  C'est inadmissible.,livraison,haute
+Le bouton de validation reste grisé et m'empêche de finir mon inscription.  Je commence à perdre patience.,technique,moyenne
+Le code de validation par SMS n'arrive jamais sur mon téléphone.  C'est bloqué.,technique,haute
+Est-ce que ce logiciel est pleinement compatible avec l'écosystème Mac ?  C'est très urgent.,information,basse
+Le colis a été jeté par-dessus le portail et a brisé l'objet à l'intérieur.  Quelqu'un peut regarder mon dossier ?,reclamation,haute
+Le bouton de validation reste grisé et m'empêche de finir mon inscription.  J'attends votre retour.,technique,haute
+Je vais immédiatement signaler vos pratiques à une association de consommateurs.  Merci de me répondre rapidement.,reclamation,moyenne
+Quelle est la durée de la garantie constructeur sur cet appareil ?  Merci de me répondre rapidement.,information,basse
+"C'est une honte, le produit reçu est visiblement d'occasion et plein de rayures.  Cordialement.",reclamation,haute
+Votre technicien est venu chez moi mais n'a absolument rien réparé.  C'est inadmissible.,reclamation,haute
+Je souhaite exercer mon droit de rétractation de 14 jours.,remboursement,moyenne
+Je voudrais savoir de quels matériaux est composé ce modèle de vêtement.  Cordialement.,information,basse
+Je n'ai pas reçu le code de retrait pour mon casier de livraison.  Pouvez-vous m'aider ?,livraison,basse
+Je souhaite changer l'adresse de livraison mais la commande est en transit.  C'est inadmissible.,livraison,haute
+Le montant remboursé sur ma carte de crédit ne correspond pas à ma facture.  Quelqu'un peut regarder mon dossier ?,remboursement,basse
+Je rencontre une erreur réseau fatale lors de la synchronisation de mes données.  C'est inadmissible.,technique,haute
+Est-il possible d'être livré en point relais plutôt qu'à domicile ?  J'attends votre retour.,livraison,basse
+L'interface est d'une lenteur extrême depuis la mise à jour d'hier.  J'attends votre retour.,technique,moyenne
+Pouvez-vous me donner les dimensions et le poids précis de cet article ?  Merci de me répondre rapidement.,information,basse
+Impossible de charger les images ou les fiches produits ce matin.  Pouvez-vous m'aider ?,technique,haute
+Le livreur n'a pas sonné et a mis un avis de passage directement.  Quelqu'un peut regarder mon dossier ?,livraison,moyenne
+L'application mobile crash systématiquement dès que je tente de me connecter.,technique,haute
+L'application mobile crash systématiquement dès que je tente de me connecter.  Je commence à perdre patience.,technique,haute
+"Le plugin de paiement refuse toutes les cartes bancaires, ça bug.  C'est inadmissible.",technique,haute
+Vous m'avez remboursé sous forme d'avoir mais j'exige un virement bancaire.  J'attends votre retour.,remboursement,basse
+Est-ce que votre magasin physique est ouvert les jours fériés ?  C'est très urgent.,information,basse
+Le montant remboursé sur ma carte de crédit ne correspond pas à ma facture.  C'est bloqué.,remboursement,haute
+Je demande à parler de toute urgence à un responsable ou au directeur du SAV.  Merci de me répondre rapidement.,reclamation,haute
+Est-ce que votre magasin physique est ouvert les jours fériés ?  Merci de me répondre rapidement.,information,basse
+Il manque la moitié des pièces et toute la visserie dans le carton d'origine.  Quelqu'un peut regarder mon dossier ?,reclamation,haute
+Je n'ai pas reçu le code de retrait pour mon casier de livraison.  Je commence à perdre patience.,livraison,moyenne
+Je n'ai pas reçu le code de retrait pour mon casier de livraison.  Cordialement.,livraison,basse
+Il manque la moitié des pièces et toute la visserie dans le carton d'origine.  Quelqu'un peut regarder mon dossier ?,reclamation,haute
+"J'ai été débité deux fois pour le même achat, merci de me rembourser l'écart.  Quelqu'un peut regarder mon dossier ?",remboursement,haute
+Le colis est arrivé déchiré et le produit est abîmé.  C'est inadmissible.,livraison,haute
+Quels sont les documents obligatoires pour valider mon compte pro ?  C'est bloqué.,information,basse
+Le code de validation par SMS n'arrive jamais sur mon téléphone.,technique,haute
+L'application mobile crash systématiquement dès que je tente de me connecter.  C'est bloqué.,technique,haute
+Combien de temps ai-je pour aller chercher mon colis au bureau de poste ?  Quelqu'un peut regarder mon dossier ?,livraison,basse
+"Le produit est tombé en panne au bout de 2 jours, je refuse l'échange, je veux l'argent.  Cordialement.",remboursement,moyenne
+"Le produit est tombé en panne au bout de 2 jours, je refuse l'échange, je veux l'argent.  Je commence à perdre patience.",remboursement,moyenne
+Mon colis est bloqué depuis une semaine à la plateforme.  Je commence à perdre patience.,livraison,haute
+"C'est une honte, le produit reçu est visiblement d'occasion et plein de rayures.  C'est bloqué.",reclamation,haute
+Le site internet affiche une erreur 500 au moment de valider le paiement.  Pouvez-vous m'aider ?,technique,haute
+"Le plugin de paiement refuse toutes les cartes bancaires, ça bug.  C'est inadmissible.",technique,haute
+Vous m'avez remboursé sous forme d'avoir mais j'exige un virement bancaire.  C'est très urgent.,remboursement,haute
+Quels sont les documents obligatoires pour valider mon compte pro ?  J'attends votre retour.,information,basse
+J'aimerais savoir si ce modèle sera bientôt de retour en stock.  C'est très urgent.,information,basse
+L'interface est d'une lenteur extrême depuis la mise à jour d'hier.  Je commence à perdre patience.,technique,haute
+Je n'ai pas reçu le code de retrait pour mon casier de livraison.  Pouvez-vous m'aider ?,livraison,moyenne
+"J'ai été débité deux fois pour le même achat, merci de me rembourser l'écart.  J'attends votre retour.",remboursement,haute
+Je ne reçois aucun e-mail pour réinitialiser mon mot de passe oublié.  C'est inadmissible.,technique,haute
+Le suivi du transporteur indique livré mais je n'ai absolument rien.  J'attends votre retour.,livraison,moyenne
+Je vais immédiatement signaler vos pratiques à une association de consommateurs.  Je commence à perdre patience.,reclamation,haute
+Je ne reçois aucun e-mail pour réinitialiser mon mot de passe oublié.  Merci de me répondre rapidement.,technique,haute
+Combien de temps ai-je pour aller chercher mon colis au bureau de poste ?  J'attends votre retour.,livraison,basse
+Proposez-vous des facilités de paiement ou des règlements en 3x sans frais ?  Pouvez-vous m'aider ?,information,basse
+Il manque la moitié des pièces et toute la visserie dans le carton d'origine.  C'est inadmissible.,reclamation,haute
+Je souhaite changer l'adresse de livraison mais la commande est en transit.,livraison,moyenne
+L'interface est d'une lenteur extrême depuis la mise à jour d'hier.  Pouvez-vous m'aider ?,technique,moyenne
+Mon compte PayPal n'a toujours pas été recrédité après mon retour.  C'est très urgent.,remboursement,haute
+Vous continuez à me prélever alors que j'ai résilié mon abonnement le mois dernier.  Cordialement.,reclamation,haute
+Est-ce que votre magasin physique est ouvert les jours fériés ?  C'est inadmissible.,information,basse
+Je n'ai pas reçu le code de retrait pour mon casier de livraison.  C'est bloqué.,livraison,haute
+Il manque la moitié des pièces et toute la visserie dans le carton d'origine.,reclamation,haute
+Je souhaite exercer mon droit de rétractation de 14 jours.  Quelqu'un peut regarder mon dossier ?,remboursement,moyenne
+Je ne reçois aucun e-mail pour réinitialiser mon mot de passe oublié.  Cordialement.,technique,haute
+Le transporteur a perdu mon colis d'après leur service client.  Je commence à perdre patience.,livraison,moyenne
+Je n'ai pas reçu le code de retrait pour mon casier de livraison.  Pouvez-vous m'aider ?,livraison,moyenne
+Quels sont vos tarifs exacts pour un abonnement annuel professionnel ?,information,basse
+Impossible de charger les images ou les fiches produits ce matin.  C'est très urgent.,technique,haute
+Proposez-vous des facilités de paiement ou des règlements en 3x sans frais ?  Pouvez-vous m'aider ?,information,basse
+Proposez-vous des facilités de paiement ou des règlements en 3x sans frais ?  C'est bloqué.,information,basse
+Vous m'avez remboursé sous forme d'avoir mais j'exige un virement bancaire.  Cordialement.,remboursement,moyenne
+Quels sont vos tarifs exacts pour un abonnement annuel professionnel ?  Je commence à perdre patience.,information,basse
+Je veux annuler ma commande immédiatement et récupérer mon argent.  J'attends votre retour.,remboursement,basse
+Le montant remboursé sur ma carte de crédit ne correspond pas à ma facture.,remboursement,moyenne
+Est-il possible d'être livré en point relais plutôt qu'à domicile ?  Merci de me répondre rapidement.,livraison,basse
+Je souhaite changer l'adresse de livraison mais la commande est en transit.  Je commence à perdre patience.,livraison,moyenne
+"J'ai été débité deux fois pour le même achat, merci de me rembourser l'écart.  J'attends votre retour.",remboursement,haute
+Le livreur n'a pas sonné et a mis un avis de passage directement.  Quelqu'un peut regarder mon dossier ?,livraison,basse
+Le bouton de validation reste grisé et m'empêche de finir mon inscription.  C'est bloqué.,technique,haute
+Je n'ai pas reçu le code de retrait pour mon casier de livraison.  J'attends votre retour.,livraison,moyenne
+Quels sont vos tarifs exacts pour un abonnement annuel professionnel ?  J'attends votre retour.,information,basse
+L'interface est d'une lenteur extrême depuis la mise à jour d'hier.,technique,moyenne
+Votre technicien est venu chez moi mais n'a absolument rien réparé.  C'est inadmissible.,reclamation,haute
+Je n'ai pas reçu le code de retrait pour mon casier de livraison.  Quelqu'un peut regarder mon dossier ?,livraison,moyenne
+Est-il possible d'être livré en point relais plutôt qu'à domicile ?  C'est bloqué.,livraison,haute
+Le montant remboursé sur ma carte de crédit ne correspond pas à ma facture.  C'est très urgent.,remboursement,haute
+Je rencontre une erreur réseau fatale lors de la synchronisation de mes données.  C'est bloqué.,technique,haute
+Quels sont les documents obligatoires pour valider mon compte pro ?  C'est inadmissible.,information,basse
+Où puis-je télécharger le manuel d'utilisation complet en version PDF ?  Je commence à perdre patience.,information,basse
+Le colis a été jeté par-dessus le portail et a brisé l'objet à l'intérieur.  C'est bloqué.,reclamation,haute
+Le service client au téléphone a été d'une impolitesse intolérable.  Pouvez-vous m'aider ?,reclamation,moyenne
+Vous continuez à me prélever alors que j'ai résilié mon abonnement le mois dernier.  Merci de me répondre rapidement.,reclamation,haute
+L'interface est d'une lenteur extrême depuis la mise à jour d'hier.  C'est inadmissible.,technique,haute
+Le service client au téléphone a été d'une impolitesse intolérable.  Cordialement.,reclamation,haute
+Le code de validation par SMS n'arrive jamais sur mon téléphone.  Cordialement.,technique,moyenne
+Le service client au téléphone a été d'une impolitesse intolérable.  Pouvez-vous m'aider ?,reclamation,moyenne
+Le transporteur a perdu mon colis d'après leur service client.  Pouvez-vous m'aider ?,livraison,basse
+Mon compte PayPal n'a toujours pas été recrédité après mon retour.,remboursement,basse
+Le transporteur a perdu mon colis d'après leur service client.  Cordialement.,livraison,basse
+Le suivi du transporteur indique livré mais je n'ai absolument rien.  C'est bloqué.,livraison,haute
+"Le plugin de paiement refuse toutes les cartes bancaires, ça bug.  Pouvez-vous m'aider ?",technique,moyenne
+Je souhaite exercer mon droit de rétractation de 14 jours.  Merci de me répondre rapidement.,remboursement,moyenne
+Le bouton de validation reste grisé et m'empêche de finir mon inscription.  Cordialement.,technique,moyenne
+Je rencontre une erreur réseau fatale lors de la synchronisation de mes données.  Merci de me répondre rapidement.,technique,haute
+Je voudrais savoir de quels matériaux est composé ce modèle de vêtement.  C'est bloqué.,information,basse
+Quels sont vos tarifs exacts pour un abonnement annuel professionnel ?  C'est bloqué.,information,basse
+L'application mobile crash systématiquement dès que je tente de me connecter.  C'est très urgent.,technique,haute
+Le code de validation par SMS n'arrive jamais sur mon téléphone.  Cordialement.,technique,haute
+Je souhaite changer l'adresse de livraison mais la commande est en transit.  C'est très urgent.,livraison,haute
+Quelle est la durée de la garantie constructeur sur cet appareil ?  Pouvez-vous m'aider ?,information,basse
+J'ai renvoyé l'article il y a deux semaines et toujours pas de remboursement.  Pouvez-vous m'aider ?,remboursement,moyenne
+Votre technicien est venu chez moi mais n'a absolument rien réparé.  Quelqu'un peut regarder mon dossier ?,reclamation,haute
+Est-ce que vous remboursez les frais de retour si le produit est défectueux ?  Je commence à perdre patience.,remboursement,basse
+Je voudrais savoir de quels matériaux est composé ce modèle de vêtement.  Pouvez-vous m'aider ?,information,basse
+Je souhaite changer l'adresse de livraison mais la commande est en transit.  C'est très urgent.,livraison,haute
+Quels sont vos tarifs exacts pour un abonnement annuel professionnel ?  Pouvez-vous m'aider ?,information,basse
+L'interface est d'une lenteur extrême depuis la mise à jour d'hier.  C'est inadmissible.,technique,haute
+Je demande à parler de toute urgence à un responsable ou au directeur du SAV.  Quelqu'un peut regarder mon dossier ?,reclamation,haute
+Impossible de charger les images ou les fiches produits ce matin.  J'attends votre retour.,technique,moyenne
+Mon compte utilisateur a été bloqué pour des raisons de sécurité inconnues.  Pouvez-vous m'aider ?,technique,haute
+Je rencontre une erreur réseau fatale lors de la synchronisation de mes données.  Quelqu'un peut regarder mon dossier ?,technique,haute
+Le colis est arrivé déchiré et le produit est abîmé.  C'est inadmissible.,livraison,haute
+Quels sont vos tarifs exacts pour un abonnement annuel professionnel ?,information,basse
+La transaction de remboursement a échoué d'après mon espace client.  Merci de me répondre rapidement.,remboursement,moyenne
+Le code de validation par SMS n'arrive jamais sur mon téléphone.  Cordialement.,technique,moyenne
+Je n'ai pas reçu le code de retrait pour mon casier de livraison.  C'est inadmissible.,livraison,haute
+Je veux annuler ma commande immédiatement et récupérer mon argent.  C'est inadmissible.,remboursement,haute
+Proposez-vous des facilités de paiement ou des règlements en 3x sans frais ?  J'attends votre retour.,information,basse
+Quels sont les documents obligatoires pour valider mon compte pro ?  Pouvez-vous m'aider ?,information,basse
+"C'est une honte, le produit reçu est visiblement d'occasion et plein de rayures.  C'est inadmissible.",reclamation,haute
+Je n'ai pas reçu le code de retrait pour mon casier de livraison.  Pouvez-vous m'aider ?,livraison,basse
+Quelle est la durée de la garantie constructeur sur cet appareil ?  C'est bloqué.,information,basse
+Votre technicien est venu chez moi mais n'a absolument rien réparé.  Je commence à perdre patience.,reclamation,moyenne
+"C'est une honte, le produit reçu est visiblement d'occasion et plein de rayures.  Cordialement.",reclamation,haute
+"Le produit est tombé en panne au bout de 2 jours, je refuse l'échange, je veux l'argent.  Quelqu'un peut regarder mon dossier ?",remboursement,basse
+Le transporteur a perdu mon colis d'après leur service client.  Pouvez-vous m'aider ?,livraison,moyenne
+Je demande à parler de toute urgence à un responsable ou au directeur du SAV.  C'est inadmissible.,reclamation,haute
+Pouvez-vous me donner les dimensions et le poids précis de cet article ?  C'est inadmissible.,information,basse
+"Le plugin de paiement refuse toutes les cartes bancaires, ça bug.  Merci de me répondre rapidement.",technique,haute
+Le montant remboursé sur ma carte de crédit ne correspond pas à ma facture.  J'attends votre retour.,remboursement,moyenne
+Où puis-je télécharger le manuel d'utilisation complet en version PDF ?  Merci de me répondre rapidement.,information,basse
+"Le plugin de paiement refuse toutes les cartes bancaires, ça bug.  C'est très urgent.",technique,haute
+Le montant remboursé sur ma carte de crédit ne correspond pas à ma facture.  C'est très urgent.,remboursement,haute
+Impossible de charger les images ou les fiches produits ce matin.  C'est très urgent.,technique,haute
+Est-ce que votre magasin physique est ouvert les jours fériés ?  Pouvez-vous m'aider ?,information,basse
+Je souhaite exercer mon droit de rétractation de 14 jours.  Quelqu'un peut regarder mon dossier ?,remboursement,basse
+Je voudrais savoir de quels matériaux est composé ce modèle de vêtement.  Cordialement.,information,basse
+Le site internet affiche une erreur 500 au moment de valider le paiement.  Quelqu'un peut regarder mon dossier ?,technique,haute
+Je n'ai pas reçu le code de retrait pour mon casier de livraison.  Quelqu'un peut regarder mon dossier ?,livraison,basse
+Je rencontre une erreur réseau fatale lors de la synchronisation de mes données.,technique,haute
+Pouvez-vous me donner les dimensions et le poids précis de cet article ?  Je commence à perdre patience.,information,basse
+Vous continuez à me prélever alors que j'ai résilié mon abonnement le mois dernier.,reclamation,moyenne
+Le code de validation par SMS n'arrive jamais sur mon téléphone.  Pouvez-vous m'aider ?,technique,moyenne
+Je voudrais savoir de quels matériaux est composé ce modèle de vêtement.  J'attends votre retour.,information,basse
+Vous continuez à me prélever alors que j'ai résilié mon abonnement le mois dernier.  C'est bloqué.,reclamation,haute
+Quels sont vos tarifs exacts pour un abonnement annuel professionnel ?  Quelqu'un peut regarder mon dossier ?,information,basse
+Proposez-vous des facilités de paiement ou des règlements en 3x sans frais ?  Cordialement.,information,basse
+Est-ce que ce logiciel est pleinement compatible avec l'écosystème Mac ?  J'attends votre retour.,information,basse
+J'ai renvoyé l'article il y a deux semaines et toujours pas de remboursement.  Quelqu'un peut regarder mon dossier ?,remboursement,moyenne
+Je ne reçois aucun e-mail pour réinitialiser mon mot de passe oublié.  J'attends votre retour.,technique,moyenne
+Le colis est arrivé déchiré et le produit est abîmé.  Quelqu'un peut regarder mon dossier ?,livraison,basse
+Où puis-je télécharger le manuel d'utilisation complet en version PDF ?  C'est bloqué.,information,basse
+Est-ce que vous remboursez les frais de retour si le produit est défectueux ?  Cordialement.,remboursement,basse
+Votre technicien est venu chez moi mais n'a absolument rien réparé.  Cordialement.,reclamation,moyenne
+Je ne reçois aucun e-mail pour réinitialiser mon mot de passe oublié.  Cordialement.,technique,moyenne
+Quelle est la durée de la garantie constructeur sur cet appareil ?  Je commence à perdre patience.,information,basse
+Je rencontre une erreur réseau fatale lors de la synchronisation de mes données.  C'est très urgent.,technique,haute
+Je ne reçois aucun e-mail pour réinitialiser mon mot de passe oublié.  C'est bloqué.,technique,haute
+Est-ce que vous remboursez les frais de retour si le produit est défectueux ?  Je commence à perdre patience.,remboursement,basse
+"Le produit est tombé en panne au bout de 2 jours, je refuse l'échange, je veux l'argent.  Pouvez-vous m'aider ?",remboursement,basse
+Quelle est la durée de la garantie constructeur sur cet appareil ?  Cordialement.,information,basse
+Mon compte PayPal n'a toujours pas été recrédité après mon retour.  Pouvez-vous m'aider ?,remboursement,basse
+Quels sont les documents obligatoires pour valider mon compte pro ?,information,basse
+Le code de validation par SMS n'arrive jamais sur mon téléphone.  C'est très urgent.,technique,haute
+Est-ce que vous remboursez les frais de retour si le produit est défectueux ?  Quelqu'un peut regarder mon dossier ?,remboursement,moyenne
+Je veux annuler ma commande immédiatement et récupérer mon argent.  C'est très urgent.,remboursement,haute
+Le suivi du transporteur indique livré mais je n'ai absolument rien.  Pouvez-vous m'aider ?,livraison,moyenne
+Je rencontre une erreur réseau fatale lors de la synchronisation de mes données.  C'est très urgent.,technique,haute
+Quelle est la durée de la garantie constructeur sur cet appareil ?  C'est très urgent.,information,basse
+Je veux annuler ma commande immédiatement et récupérer mon argent.  C'est bloqué.,remboursement,haute
+Je souhaite exercer mon droit de rétractation de 14 jours.,remboursement,basse
+Impossible de charger les images ou les fiches produits ce matin.  Quelqu'un peut regarder mon dossier ?,technique,haute
+L'appareil dégage une odeur de brûlé très dangereuse après 5 minutes.  J'attends votre retour.,reclamation,moyenne
+L'interface est d'une lenteur extrême depuis la mise à jour d'hier.  Merci de me répondre rapidement.,technique,haute
+Est-ce que ce logiciel est pleinement compatible avec l'écosystème Mac ?  Quelqu'un peut regarder mon dossier ?,information,basse
+Mon compte utilisateur a été bloqué pour des raisons de sécurité inconnues.  J'attends votre retour.,technique,haute
+Quelle est la durée de la garantie constructeur sur cet appareil ?  C'est très urgent.,information,basse
+"Le produit est tombé en panne au bout de 2 jours, je refuse l'échange, je veux l'argent.  C'est très urgent.",remboursement,haute
+L'application mobile crash systématiquement dès que je tente de me connecter.  Quelqu'un peut regarder mon dossier ?,technique,haute
+Le bouton de validation reste grisé et m'empêche de finir mon inscription.  Pouvez-vous m'aider ?,technique,moyenne
+Je ne reçois aucun e-mail pour réinitialiser mon mot de passe oublié.  C'est très urgent.,technique,haute
+L'interface est d'une lenteur extrême depuis la mise à jour d'hier.  J'attends votre retour.,technique,moyenne
+Le service client au téléphone a été d'une impolitesse intolérable.  Merci de me répondre rapidement.,reclamation,haute
+L'application mobile crash systématiquement dès que je tente de me connecter.  C'est inadmissible.,technique,haute
+Le transporteur a perdu mon colis d'après leur service client.  J'attends votre retour.,livraison,basse
+"J'ai été débité deux fois pour le même achat, merci de me rembourser l'écart.  Pouvez-vous m'aider ?",remboursement,haute
+Impossible de charger les images ou les fiches produits ce matin.,technique,haute
+Est-il possible d'être livré en point relais plutôt qu'à domicile ?  C'est très urgent.,livraison,haute
+J'ai renvoyé l'article il y a deux semaines et toujours pas de remboursement.  Je commence à perdre patience.,remboursement,basse
+Je souhaite exercer mon droit de rétractation de 14 jours.  Quelqu'un peut regarder mon dossier ?,remboursement,moyenne
+Mon colis est bloqué depuis une semaine à la plateforme.  Je commence à perdre patience.,livraison,haute
+Je veux annuler ma commande immédiatement et récupérer mon argent.  J'attends votre retour.,remboursement,basse
+Le suivi du transporteur indique livré mais je n'ai absolument rien.  Merci de me répondre rapidement.,livraison,basse
+Mon colis est bloqué depuis une semaine à la plateforme.  Merci de me répondre rapidement.,livraison,haute
+Je demande à parler de toute urgence à un responsable ou au directeur du SAV.  Quelqu'un peut regarder mon dossier ?,reclamation,moyenne
+Je n'ai pas reçu le code de retrait pour mon casier de livraison.  C'est bloqué.,livraison,haute
+Quels sont vos tarifs exacts pour un abonnement annuel professionnel ?  J'attends votre retour.,information,basse
+Proposez-vous des facilités de paiement ou des règlements en 3x sans frais ?  C'est très urgent.,information,basse
+Mon compte utilisateur a été bloqué pour des raisons de sécurité inconnues.,technique,haute
+Quels sont les documents obligatoires pour valider mon compte pro ?  Merci de me répondre rapidement.,information,basse
+Quelle est la durée de la garantie constructeur sur cet appareil ?  C'est très urgent.,information,basse
+Le livreur a déposé le colis sur le paillasson sans mon accord.  Cordialement.,livraison,moyenne
+Où puis-je télécharger le manuel d'utilisation complet en version PDF ?  J'attends votre retour.,information,basse
+Où puis-je télécharger le manuel d'utilisation complet en version PDF ?,information,basse
+Vous continuez à me prélever alors que j'ai résilié mon abonnement le mois dernier.,reclamation,haute
+Le code de validation par SMS n'arrive jamais sur mon téléphone.,technique,haute
+Est-il possible d'être livré en point relais plutôt qu'à domicile ?  Merci de me répondre rapidement.,livraison,moyenne
+Quels sont les documents obligatoires pour valider mon compte pro ?  C'est très urgent.,information,basse
+Est-il possible d'être livré en point relais plutôt qu'à domicile ?  J'attends votre retour.,livraison,basse
+Je souhaite exercer mon droit de rétractation de 14 jours.  Quelqu'un peut regarder mon dossier ?,remboursement,moyenne
+Le montant remboursé sur ma carte de crédit ne correspond pas à ma facture.  Quelqu'un peut regarder mon dossier ?,remboursement,moyenne
+Impossible de charger les images ou les fiches produits ce matin.,technique,moyenne
+Est-il possible d'être livré en point relais plutôt qu'à domicile ?  Je commence à perdre patience.,livraison,basse

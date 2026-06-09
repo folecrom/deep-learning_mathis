@@ -1,4 +1,4 @@
-````markdown
+
 # Système Intelligent de Gestion et Priorisation des Tickets Support
 
 ## Présentation du projet

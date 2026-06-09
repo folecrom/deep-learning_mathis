@@ -1,6 +1,6 @@
-# 🎫 Système Intelligent de Gestion et Priorisation des Tickets Support
+# Système Intelligent de Gestion et Priorisation des Tickets Support
 
-## 📌 Présentation du projet
+## Présentation du projet
 
 Ce projet vise à automatiser la gestion des tickets support générés à partir des e-mails clients grâce à l'intelligence artificielle et au traitement automatique du langage naturel (NLP).
 
@@ -10,7 +10,7 @@ Le système s'appuie sur un modèle de Deep Learning basé sur **CamemBERT**, sp
 
 ---
 
-# 🎯 Objectifs
+# Objectifs
 
 ## Objectif principal
 
@@ -29,7 +29,7 @@ Développer un système capable de prédire automatiquement la priorité d'un ti
 
 ---
 
-# ❓ Problématique
+# Problématique
 
 Les entreprises reçoivent quotidiennement de nombreux e-mails liés à :
 
@@ -45,7 +45,7 @@ Comment automatiser l'analyse de ces e-mails afin d'identifier rapidement les de
 
 ---
 
-# 🏗️ Architecture du système
+# Architecture du système
 
 ```text
 E-mails Clients
@@ -76,7 +76,7 @@ Traitement par le Support
 
 ---
 
-# 📥 Données d'entrée
+# Données d'entrée
 
 Chaque ticket contient les informations suivantes :
 
@@ -201,7 +201,7 @@ Haute
 
 ---
 
-# 🧪 Cas d'utilisation
+# Cas d'utilisation
 
 ## Cas 1 : Retard de livraison
 

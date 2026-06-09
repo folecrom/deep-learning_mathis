@@ -23,7 +23,6 @@ print(f"Utilisation de l'appareil : {device}")
 # =========================
 # 2. LOAD DATA & FUSION
 # =========================
-# 1. Chargement et nettoyage du fichier initial (tickets.csv)
 df_original = pd.read_csv(
     "tickets.csv",
     encoding="latin1",
@@ -42,7 +41,6 @@ df_supplementaire = pd.read_csv(
     encoding="latin1"
 )
 
-# 3. Fusion des deux DataFrames pour enrichir le jeu de données
 df = pd.concat([df_original, df_supplementaire], ignore_index=True)
 
 # =========================
@@ -63,7 +61,6 @@ print(dict(zip(le.classes_, le.transform(le.classes_))))
 # =========================
 # 5. INPUT TEXT (STRUCTURE AMÉLIORÉE)
 # =========================
-# Utilisation de séparateurs clairs pour mieux guider le mécanisme d'attention
 df["input_text"] = (
     "CONTEXTE: " + df["category"].astype(str)
     + " | MESSAGE: " + df["ticket_text"].astype(str)
@@ -77,7 +74,7 @@ X_train, X_test, y_train, y_test = train_test_split(
     df["label"],
     test_size=0.2,
     random_state=42,
-    stratify=df["label"]  # Maintient l'équilibre des classes dans le train et le test
+    stratify=df["label"]
 )
 
 # =========================
@@ -150,7 +147,7 @@ training_args = TrainingArguments(
     logging_dir="./logs",
     eval_strategy="epoch",        
     save_strategy="epoch",
-    load_best_model_at_end=True,        # Restaure automatiquement les meilleurs poids trouvés
+    load_best_model_at_end=True,
     metric_for_best_model="f1_macro",
     disable_tqdm=False
 )
